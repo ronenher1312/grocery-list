@@ -1,0 +1,86 @@
+{
+ "lists": {
+  "קניות יום שישי 25.12.26": [
+   {
+    "id": "gh_1",
+    "name": "עגבניות",
+    "category": "ירקות",
+    "qty": 0.5,
+    "unit": "ק\"ג",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "gh_2",
+    "name": "מלפפון",
+    "category": "ירקות",
+    "qty": 0.5,
+    "unit": "ק\"ג",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "gh_3",
+    "name": "פלפל אדום",
+    "category": "ירקות",
+    "qty": 1,
+    "unit": "ק\"ג",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "gh_4",
+    "name": "חצילים",
+    "category": "ירקות",
+    "qty": 1,
+    "unit": "ק\"ג",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "gh_5",
+    "name": "שומר",
+    "category": "ירקות",
+    "qty": 1,
+    "unit": "ק\"ג",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "gh_6",
+    "name": "בננות",
+    "category": "פירות",
+    "qty": 1,
+    "unit": "ק\"ג",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "gh_7",
+    "name": "חלב",
+    "category": "מוצרי חלב",
+    "qty": 1,
+    "unit": "יחידה",
+    "note": "נטע",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   }
+  ],
+  "קנייה שבועית": []
+ },
+ "customCats": {},
+ "weeklyList": "קניות יום שישי 25.12.26"
+}
