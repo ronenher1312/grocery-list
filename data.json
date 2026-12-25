@@ -14,17 +14,6 @@
     "photoBase64": null
    },
    {
-    "id": "sp_1798189471832_bm3ven",
-    "name": "פריט בדיקת סנכרון",
-    "category": "פירות",
-    "qty": 0.5,
-    "unit": "ק\"ג",
-    "note": "בדיקה",
-    "done": false,
-    "fav": false,
-    "photoBase64": null
-   },
-   {
     "id": "sp_1798189427967_r2ctit",
     "name": "גבינת שמנת גד פטריות כמהין",
     "category": "מוצרי חלב",
