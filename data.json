@@ -77,6 +77,17 @@
     "done": false,
     "fav": false,
     "photoBase64": null
+   },
+   {
+    "id": "gh_8",
+    "name": "אבקת סוכר",
+    "category": "אפייה ותבלינים",
+    "qty": 1,
+    "unit": "יחידה",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
    }
   ],
   "קנייה שבועית": []
