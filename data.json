@@ -88,6 +88,17 @@
     "done": false,
     "fav": false,
     "photoBase64": null
+   },
+   {
+    "id": "gh_9",
+    "name": "Tnx לכביסה",
+    "category": "ניקיון",
+    "qty": 1,
+    "unit": "יחידה",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
    }
   ],
   "קנייה שבועית": []
