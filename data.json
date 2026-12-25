@@ -99,6 +99,17 @@
     "done": false,
     "fav": false,
     "photoBase64": null
+   },
+   {
+    "id": "gh_10",
+    "name": "סרדינים",
+    "category": "שימורים וקטניות",
+    "qty": 2,
+    "unit": "יחידה",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
    }
   ],
   "קנייה שבועית": []
