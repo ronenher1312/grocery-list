@@ -14,6 +14,50 @@
     "photoBase64": null
    },
    {
+    "id": "sp_1798189548207_b19dm8",
+    "name": "קוואקר",
+    "category": "שימורים וקטניות",
+    "qty": 1,
+    "unit": "יחידה",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "sp_1798189548238_1qcwjh",
+    "name": "נטורינה",
+    "category": "פירות",
+    "qty": 1,
+    "unit": "ק\"ג",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "sp_1798189548269_gwmpj6",
+    "name": "ממרח תמרים",
+    "category": "שימורים וקטניות",
+    "qty": 1,
+    "unit": "יחידה",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "sp_1798189471832_bm3ven",
+    "name": "פריט בדיקת סנכרון",
+    "category": "פירות",
+    "qty": 0.5,
+    "unit": "ק\"ג",
+    "note": "בדיקה",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
     "id": "sp_1798189427967_r2ctit",
     "name": "גבינת שמנת גד פטריות כמהין",
     "category": "מוצרי חלב",
@@ -152,6 +196,17 @@
     "qty": 1,
     "unit": "יחידה",
     "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
+    "id": "sp_1798189483033_8qu5z9",
+    "name": "מים מינרלים",
+    "category": "שתייה",
+    "qty": 6,
+    "unit": "יחידה",
+    "note": "בקבוק ליטר",
     "done": false,
     "fav": false,
     "photoBase64": null
