@@ -9,7 +9,7 @@
     "qty": 0.5,
     "unit": "ק\"ג",
     "note": "",
-    "done": false,
+    "done": true,
     "fav": false,
     "photoBase64": null
    },
