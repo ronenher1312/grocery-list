@@ -14,6 +14,17 @@
     "photoBase64": null
    },
    {
+    "id": "sp_1798189567121_c2f8el",
+    "name": "מגבות נייר",
+    "category": "ניקיון",
+    "qty": 1,
+    "unit": "יחידה",
+    "note": "",
+    "done": false,
+    "fav": false,
+    "photoBase64": null
+   },
+   {
     "id": "sp_1798189548207_b19dm8",
     "name": "קוואקר",
     "category": "שימורים וקטניות",
